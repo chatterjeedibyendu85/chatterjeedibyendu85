@@ -4,8 +4,9 @@
 
 I design, secure and run the tools people use every day: SharePoint, Teams, OneDrive, Exchange Online, Microsoft 365 Copilot and the Power Platform. 12+ years across India and Canada, from on-premises SharePoint farms to AI agents in Teams.
 
-🌐 **Portfolio:** [chatterjeedibyendu85.github.io](https://chatterjeedibyendu85.github.io)
-▶️ **Project reel:** [9 projects in about 2 minutes](https://chatterjeedibyendu85.github.io/reel.html)
+🌐 **Portfolio:** [chatterjeedibyendu85.github.io](https://chatterjeedibyendu85.github.io)<br>
+💼 **LinkedIn:** [linkedin.com/in/dibyenduchatterjee85](https://www.linkedin.com/in/dibyenduchatterjee85)<br>
+▶️ **Project reel:** [9 projects in about 2 minutes](https://chatterjeedibyendu85.github.io/reel.html)<br>
 📍 Prince George, BC · open to roles in North Vancouver and Victoria
 
 ---
@@ -14,7 +15,7 @@ I design, secure and run the tools people use every day: SharePoint, Teams, OneD
 
 - 🏢 **Sus Yah**, a staff intranet I designed for 500+ staff: personal home page, "I need to…" hub, Help Centre, self-service site requests and a staff forum
 - 🤖 **Copilot Studio agents** in Teams that answer HR and policy questions and handle IT help desk requests
-- ⚙️ **Claude Code automation** for onboarding and offboarding: accounts, licences and access, set up and removed automatically
+- ⚙️ **AI automation** for onboarding and offboarding: accounts, licences and access, set up and removed automatically
 
 ### Highlights
 
@@ -37,7 +38,9 @@ I design, secure and run the tools people use every day: SharePoint, Teams, OneD
 
 ### Toolkit
 
-`SharePoint Online` `Teams` `OneDrive` `Exchange Online` `Microsoft 365 Copilot` `Copilot Studio` `Microsoft Purview` `Entra ID` `Intune` `Power Apps` `Power Automate` `Power BI` `PowerShell` `SPFx` `Azure` `Claude Code` `ServiceNow`
+`SharePoint Online` `Teams` `OneDrive` `Exchange Online` `Microsoft 365 Copilot` `Copilot Studio` `Microsoft Purview` `Entra ID` `Intune` `Power Apps` `Power Automate` `Power BI` `PowerShell` `SPFx` `Azure` `ServiceNow`
+
+**Programming languages:** `PowerShell` `TypeScript` `JavaScript` `HTML5 & CSS` `SQL` `Python`
 
 ### Certifications
 
