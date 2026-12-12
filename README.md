@@ -21,7 +21,7 @@ I design, secure and run the tools people use every day: SharePoint, Teams, OneD
 
 | | |
 |---|---|
-| **5+ TB** | migrated from on-premises SharePoint 2013/2016/2019 to SharePoint Online |
+| **5+ TB** | migrated from hybrid SharePoint 2013 to SharePoint Online |
 | **100+** | users rolled onto Microsoft 365 Copilot, after Purview labels, DLP and an oversharing cleanup |
 | **75%+** | faster purchase approvals with a Power Apps and Power Automate system |
 | **25%** | cut in Azure cloud spend for Ernst & Young (via Tech Mahindra) |
@@ -32,7 +32,7 @@ I design, secure and run the tools people use every day: SharePoint, Teams, OneD
 - **SharePoint / Microsoft 365 Analyst**, Carrier Sekani Family Services · 2025–now
 - **SharePoint & Power Platform Engineer**, Tech Mahindra (client Ernst & Young) · 2022–2025
 - **SharePoint & IT Systems Administrator** (contract), Orlando Corporation; Quantum Lifecycle Partners · 2022
-- **Deputy Manager, Cloud Specialist**, Grasim Industries (Aditya Birla Group) · 2018–2022
+- **Cloud Architect | Deputy Manager**, Grasim Industries (Aditya Birla Group) · 2018–2022
 - **SharePoint Administrator**, Lumen21 · 2016–2018
 - **Technical Consultant**, Wipro · 2013–2016
 
