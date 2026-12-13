@@ -6,14 +6,13 @@ I design, secure and run the tools people use every day: SharePoint, Teams, OneD
 
 🌐 **Portfolio:** [chatterjeedibyendu85.github.io](https://chatterjeedibyendu85.github.io)<br>
 💼 **LinkedIn:** [linkedin.com/in/dibyenduchatterjee85](https://www.linkedin.com/in/dibyenduchatterjee85)<br>
-▶️ **Project reel:** [9 projects in about 2 minutes](https://chatterjeedibyendu85.github.io/reel.html)<br>
+▶️ **Project reel:** [8 projects in about 2 minutes](https://chatterjeedibyendu85.github.io/reel.html)<br>
 📍 Prince George, BC · open to roles in North Vancouver and Victoria
 
 ---
 
 ### What I'm working on now
 
-- 🏢 **A staff intranet** I designed for 500+ staff: personal home page, "I need to…" hub, Help Centre, self-service site requests and a staff forum
 - 🤖 **Copilot Studio agents** in Teams that answer HR and policy questions and handle IT help desk requests
 - ⚙️ **AI automation** for onboarding and offboarding: accounts, licences and access, set up and removed automatically
 
