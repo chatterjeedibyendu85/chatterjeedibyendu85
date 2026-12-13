@@ -29,7 +29,8 @@ I design, secure and run the tools people use every day: SharePoint, Teams, OneD
 
 - **SharePoint / Microsoft 365 Analyst**, Carrier Sekani Family Services · 2025–now
 - **SharePoint & Power Platform Engineer**, Tech Mahindra (client Ernst & Young) · 2022–2025
-- **SharePoint & IT Systems Administrator** (contract), Orlando Corporation; Quantum Lifecycle Partners · 2022
+- **SharePoint Administrator**, Orlando Corporation · 2022
+- **IT Systems Administrator**, Quantum Lifecycle Partners · 2022
 - **Cloud Architect | Deputy Manager**, Grasim Industries (Aditya Birla Group) · 2018–2022
 - **SharePoint Administrator**, Lumen21 · 2016–2018
 - **Technical Consultant**, Wipro · 2013–2016
