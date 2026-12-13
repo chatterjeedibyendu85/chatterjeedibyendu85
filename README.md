@@ -6,8 +6,7 @@ I design, secure and run the tools people use every day: SharePoint, Teams, OneD
 
 🌐 **Portfolio:** [chatterjeedibyendu85.github.io](https://chatterjeedibyendu85.github.io)<br>
 💼 **LinkedIn:** [linkedin.com/in/dibyenduchatterjee85](https://www.linkedin.com/in/dibyenduchatterjee85)<br>
-▶️ **Project reel:** [8 projects in about 2 minutes](https://chatterjeedibyendu85.github.io/reel.html)<br>
-📍 Prince George, BC · open to roles in North Vancouver and Victoria
+▶️ **Project reel:** [8 projects in about 2 minutes](https://chatterjeedibyendu85.github.io/reel.html)
 
 ---
 
