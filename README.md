@@ -13,7 +13,7 @@ I design, secure and run the tools people use every day: SharePoint, Teams, OneD
 
 ### What I'm working on now
 
-- 🏢 **Sus Yah**, a staff intranet I designed for 500+ staff: personal home page, "I need to…" hub, Help Centre, self-service site requests and a staff forum
+- 🏢 **A staff intranet** I designed for 500+ staff: personal home page, "I need to…" hub, Help Centre, self-service site requests and a staff forum
 - 🤖 **Copilot Studio agents** in Teams that answer HR and policy questions and handle IT help desk requests
 - ⚙️ **AI automation** for onboarding and offboarding: accounts, licences and access, set up and removed automatically
 
